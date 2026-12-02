@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 15:30",
+  "generated_at": "2026-12-02 21:30",
   "cutoff_date": "2025-09-01",
-  "count": 70,
+  "count": 71,
   "items": [
     {
       "title": "【岐黄·先声】北京中医药大学第13周志愿活动预告",
@@ -92,6 +92,24 @@
       "checked_at": "2026-12-02",
       "verified_at": "2026-12-02",
       "id": "df3ed494e576"
+    },
+    {
+      "title": "北京中医药大学2026年新社团成立结果公示",
+      "account": "bucm社联",
+      "publish_date": "2026-12-02",
+      "url": "https://mp.weixin.qq.com/s/zUTLfg5ERL1BtlDNJj04ng",
+      "summary": "",
+      "credit": null,
+      "credit_type": "社团活动",
+      "deadline": null,
+      "status": "unknown",
+      "source_level": "C",
+      "source_type": "rss",
+      "evidence": "",
+      "link_ok": true,
+      "checked_at": "2026-12-02",
+      "verified_at": "2026-12-02",
+      "id": "5fd1031c3d0b"
     },
     {
       "title": "【杏林飘香】北中医&央音志愿推送",
