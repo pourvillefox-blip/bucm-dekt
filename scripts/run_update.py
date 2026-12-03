@@ -94,11 +94,14 @@ def main() -> int:
         if cfg.get("deploy", {}).get("enabled"):
             deploy_ok = run("deploy.py", required=False)
             if not deploy_ok:
+                status = "error"
+                error = "部署到 GitHub Pages 失败，线上页面可能未更新"
+                log.error(error)
                 send_email(
                     "[告警] 第二课堂网页部署失败",
                     f"数据已更新（{count} 条），但推送到 GitHub Pages 失败。\n"
                     f"时间：{datetime.now():%Y-%m-%d %H:%M}\n"
-                    f"请检查日志：{ROOT / 'logs'}",
+                    f"请检查 GitHub 登录凭据和日志：{ROOT / 'logs'}",
                     topic="deploy",
                 )
     except Exception as exc:  # noqa: BLE001
