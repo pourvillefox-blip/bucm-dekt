@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-06 09:30",
+  "generated_at": "2026-12-06 21:30",
   "cutoff_date": "2025-09-01",
-  "count": 73,
+  "count": 74,
   "items": [
+    {
+      "title": "【社团｜活动预告】12月7日-12月13日活动预告来啦~",
+      "account": "bucm社联",
+      "publish_date": "2026-12-06",
+      "url": "https://mp.weixin.qq.com/s/bOmh14hexupXumkDq12Nug",
+      "summary": "",
+      "credit": null,
+      "credit_type": "社团活动",
+      "deadline": null,
+      "status": "active",
+      "source_level": "C",
+      "source_type": "rss",
+      "evidence": "",
+      "link_ok": true,
+      "checked_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "id": "75d704e67c30"
+    },
     {
       "title": "【博思论道·第215讲】药理学和中药药理学期末复习指导预告",
       "account": "岐黄青年汇",
