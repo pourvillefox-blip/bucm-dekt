@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08 09:30",
+  "generated_at": "2026-12-08 15:30",
   "cutoff_date": "2025-09-01",
-  "count": 76,
+  "count": 77,
   "items": [
     {
       "title": "【社团｜活动预告】12月7日-12月13日活动预告来啦~",
@@ -110,6 +110,24 @@
       "checked_at": "2026-12-08",
       "verified_at": "2026-12-08",
       "id": "2c2d2f75a09a"
+    },
+    {
+      "title": "【学生团体部｜社团文化月】第十三届社团文化月音舞展演圆满完成",
+      "account": "bucm社联",
+      "publish_date": "2026-12-08",
+      "url": "https://mp.weixin.qq.com/s/pwlm1Y_btA2v39pOX-F7Eg",
+      "summary": "",
+      "credit": null,
+      "credit_type": "社团活动",
+      "deadline": null,
+      "status": "unknown",
+      "source_level": "C",
+      "source_type": "rss",
+      "evidence": "",
+      "link_ok": true,
+      "checked_at": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "id": "311d74f71f01"
     },
     {
       "title": "【岐黄·时事】第十三届志愿文化月“志愿携手做”活动十佳志愿服务项目名单公示",
