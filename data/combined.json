@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-21 09:30",
+  "generated_at": "2026-12-21 21:34",
   "cutoff_date": "2025-09-01",
   "count": 84,
   "items": [
+    {
+      "title": "【社团｜活动预告】12月21日到12月27日活动预告来啦~",
+      "account": "bucm社联",
+      "publish_date": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s/vKRn54VChPwmnqEVToWwwA",
+      "summary": "活动预告 社团活动来啦！快来get你喜欢的吧！ 叮咚！ 这里有一份社团活动的邀请函 请注意查收 又双叒叕配音社 活动简介 配音社周常 周常活动固定在 每周六晚开 展，采用线上形式进行。活动以“走本”实战和配音交流为主，社员可自由 上麦试音、互动聊天、演绎剧本片段 ，学长学姐也会分享配音技巧、带练戏感。无论零基础还是老社员，都能在轻松欢乐的氛围里 锻炼声音、释",
+      "credit": "0.1",
+      "credit_type": "讲座活动",
+      "deadline": null,
+      "status": "active",
+      "source_level": "A",
+      "source_type": "rss",
+      "evidence": "参与本次活动可获得 第二课堂综合素质0.1学分 时间： 12月23日 18:30-20:30 地点： 良东246 覆盖人群： 全校学生 联系人： 张铭佳 活动类型： 智育 讲座 报名方式： 扫码进入活动群聊 自强社 活动简介 衣物募捐活动 回收同学们 闲置衣物， 捐赠给有需要的人。",
+      "link_ok": true,
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
+      "id": "2905007a4043"
+    },
     {
       "title": "【学生团体部｜社团文化月】闭幕式观众火热招募中～",
       "account": "bucm社联",
@@ -94,6 +112,24 @@
       "id": "92d0e1d74377"
     },
     {
+      "title": "北京中医药大学首届“丹心杯”职业规划大赛金牌选手风采展示",
+      "account": "北京中医药大学",
+      "publish_date": "2026-12-21",
+      "url": "https://mp.weixin.qq.com/s/yI03fKfJOld94hzsVXat2w",
+      "summary": "学校首届“丹心杯”大学生职业规划大赛暨第四届全国大学生职业规划大赛校内选拔赛自启动以来，广泛动员、精心组织，全校学子积极报名参与，报名人数创历史新高。 大赛分为成长赛道、本科就业赛道、研究生就业赛道，经过院赛推荐、校赛复赛、小组赛多轮严格评审与激烈比拼，评选产生 校赛金奖12名、银奖19名、铜奖28名 。12月22日，12名金奖选手将在排位赛再次角逐，欢迎广",
+      "credit": null,
+      "credit_type": "学术科技",
+      "deadline": null,
+      "status": "unknown",
+      "source_level": "C",
+      "source_type": "rss",
+      "evidence": "",
+      "link_ok": true,
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
+      "id": "8cb5ef7f7061"
+    },
+    {
       "title": "【岐黄·时事】薪火传善意，岐黄担初心——校团委举办校级十佳志愿者评选活动",
       "account": "岐黄志愿者之家",
       "publish_date": "2026-12-20",
@@ -179,8 +215,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "ef95c5c19c7a"
     },
     {
@@ -197,8 +233,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "833ea1b12c27"
     },
     {
@@ -269,8 +305,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "6bc729e76096"
     },
     {
@@ -539,8 +575,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "207e6096b8e0"
     },
     {
@@ -557,8 +593,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "1a67c2b59429"
     },
     {
@@ -724,24 +760,6 @@
       "id": "f51baf732b2d"
     },
     {
-      "title": "正式开班！北中医&美国史蒂文斯理工学院合作办学，为健康时代而来！",
-      "account": "北京中医药大学",
-      "publish_date": "2026-11-15",
-      "url": "https://mp.weixin.qq.com/s/jQBopVrVKlv5cw6UDzWHsQ",
-      "summary": "11月14日，北京中医药大学与美国史蒂文斯理工学院国际合作办学项目——“医疗健康领导力与管理专业硕士项目”开班仪式在和平街校区举行。我校副校长丁霞，中央财经大学教授陈俊华，我校国际合作处副处长安超，管理学院 党委书记李蔓荻、 院长李瑞锋、副院长石学峰、党委副书记周磊，首届班主任姚园，授课副教授赵丽颖参加开班仪式。开班仪式由项目执行负责人石学峰副院长主持。 0",
-      "credit": null,
-      "credit_type": "学术科技",
-      "deadline": null,
-      "status": "unknown",
-      "source_level": "A",
-      "source_type": "rss",
-      "evidence": "",
-      "link_ok": true,
-      "checked_at": "2026-12-21",
-      "verified_at": "2026-12-21",
-      "id": "5e8237848470"
-    },
-    {
       "title": "【岐黄·招募】11.19良乡图书馆大师剧演出志愿者",
       "account": "岐黄志愿者之家",
       "publish_date": "2026-11-15",
@@ -845,8 +863,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "547c06eb1d55"
     },
     {
@@ -935,8 +953,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "e725c54e57e1"
     },
     {
@@ -953,8 +971,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "e92b5edf1693"
     },
     {
@@ -971,8 +989,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "079a312dfab9"
     },
     {
@@ -989,8 +1007,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "2289ff1161ea"
     },
     {
@@ -1007,8 +1025,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "2056ed048054"
     },
     {
@@ -1025,27 +1043,9 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "67dc3cfe58c0"
-    },
-    {
-      "title": "校团委举办“七秩岐黄传薪火，鼎新致远济苍生”北京中医药大学70周年校庆志愿者系列培训活动",
-      "account": "校团委·新闻动态",
-      "publish_date": "2026-09-08",
-      "url": "https://tuanwei.bucm.edu.cn/qnzx/xwllk/3c412835a24d4d21ad21105e83c59ce4.htm",
-      "summary": "为深入学习贯彻新时代青年使命担当，厚植北中医青年爱校荣校情怀，凝聚青年学子奋进力量，以昂扬风貌、过硬素质、优良作风迎接我校建校70周年校庆系列工作，9月7日，校团委于良乡校区学生活动中心四层举办“七秩岐黄传薪火，鼎新致远济苍生”北京中医药大学70周年校庆志愿者系列培训活动。北京中医药大学原党委副书记、副校长翟双庆，博物馆校史馆主任宋珊珊作为主讲嘉宾应邀出席。",
-      "credit": null,
-      "credit_type": "志愿服务",
-      "deadline": null,
-      "status": "unknown",
-      "source_level": "C",
-      "source_type": "official",
-      "evidence": "",
-      "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
-      "id": "7e79a26ba3e5"
     },
     {
       "title": "关于邀请全校师生赴内蒙古开展“京蒙协作 30 年”主题社会实践的函",
@@ -1061,8 +1061,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "f45b99cecbbc"
     },
     {
@@ -1079,8 +1079,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "e9a9460cac4a"
     },
     {
@@ -1097,8 +1097,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "15c42ba347c3"
     },
     {
@@ -1115,8 +1115,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "8f5bdd61a524"
     },
     {
@@ -1133,8 +1133,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "0326471e6fd9"
     },
     {
@@ -1151,8 +1151,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "8223431f656f"
     },
     {
@@ -1169,8 +1169,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "0e7ae6b9ffd7"
     },
     {
@@ -1187,8 +1187,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "34e8c079401b"
     },
     {
@@ -1205,8 +1205,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "4036589be253"
     },
     {
@@ -1223,8 +1223,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "bce4b9a413fc"
     },
     {
@@ -1241,8 +1241,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "a22e09e86dee"
     },
     {
@@ -1259,8 +1259,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "62c0926aeb4b"
     },
     {
@@ -1277,8 +1277,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "711f28887a97"
     },
     {
@@ -1295,8 +1295,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "7f78e4007c74"
     },
     {
@@ -1313,8 +1313,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "0fce54dbc87b"
     },
     {
@@ -1331,8 +1331,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "62543bc23c0c"
     },
     {
@@ -1349,8 +1349,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "310493c37df0"
     },
     {
@@ -1367,8 +1367,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "d4fd1dac12bb"
     },
     {
@@ -1385,8 +1385,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "365834f42a14"
     },
     {
@@ -1403,8 +1403,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "9f86c3d9d29d"
     },
     {
@@ -1421,8 +1421,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "ceac30413a84"
     },
     {
@@ -1439,8 +1439,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "82a9b6e2de3f"
     },
     {
@@ -1457,8 +1457,8 @@
       "source_type": "official",
       "evidence": "",
       "link_ok": true,
-      "checked_at": "2026-12-17",
-      "verified_at": "2026-12-17",
+      "checked_at": "2026-12-21",
+      "verified_at": "2026-12-21",
       "id": "9c8f8fec50b8"
     },
     {

@@ -7,6 +7,7 @@ import logging
 import os
 from logging.handlers import RotatingFileHandler
 import re
+import socket
 import tempfile
 import time
 import urllib.error
@@ -15,6 +16,18 @@ import zlib
 from datetime import date, datetime, timedelta
 from html import unescape
 from pathlib import Path
+
+# 强制 IPv4：学校站点 IPv6 常不通，Python 默认优先 AAAA 会卡在 SYN_SENT
+_orig_getaddrinfo = socket.getaddrinfo
+
+
+def _getaddrinfo_ipv4(host, port, family=0, type=0, proto=0, flags=0):
+    if family == 0:
+        family = socket.AF_INET
+    return _orig_getaddrinfo(host, port, family, type, proto, flags)
+
+
+socket.getaddrinfo = _getaddrinfo_ipv4
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"

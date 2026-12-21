@@ -177,7 +177,7 @@ def _fetch_url(url: str) -> str:
     if curl:
         try:
             proc = subprocess.run(
-                [curl, "-sSL", "--max-time", "25", "-H", "Cache-Control: no-cache", url],
+                [curl, "-4", "-sSL", "--max-time", "25", "-H", "Cache-Control: no-cache", url],
                 capture_output=True,
             )
             if proc.returncode == 0 and proc.stdout:
