@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 09:30",
+  "generated_at": "2026-12-31 15:30",
   "cutoff_date": "2025-09-01",
   "count": 90,
   "items": [
@@ -76,6 +76,24 @@
       "id": "5faa269b3e23"
     },
     {
+      "title": "【学生团体部｜活动回顾】12.14~ 12.20活动回顾来啦～",
+      "account": "bucm社联",
+      "publish_date": "2026-12-31",
+      "url": "https://mp.weixin.qq.com/s/hDSqtWynbPHNjDc2Etv01w",
+      "summary": "",
+      "credit": null,
+      "credit_type": "综合素质",
+      "deadline": null,
+      "status": "unknown",
+      "source_level": "C",
+      "source_type": "rss",
+      "evidence": "",
+      "link_ok": true,
+      "checked_at": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "id": "dc6f8ecb5e03"
+    },
+    {
       "title": "【学生团体部｜社团文化月】闭幕式圆满落幕",
       "account": "bucm社联",
       "publish_date": "2026-12-30",
@@ -110,24 +128,6 @@
       "checked_at": "2026-12-31",
       "verified_at": "2026-12-31",
       "id": "027f07fcd8da"
-    },
-    {
-      "title": "【学生团体部｜活动回顾】12.14~ 12.20活动回顾来啦～",
-      "account": "bucm社联",
-      "publish_date": "2026-12-28",
-      "url": "https://mp.weixin.qq.com/s/65MP32OhyV1ZfilAP9qs0Q",
-      "summary": "活动回顾 社团活动回顾 简影手工社 活动简介 组织名称: 简影手工社 活动负责人: 廖舒岚 活动名称: 石膏娃娃涂色体验活动 举办时间: 12.19 15:00—17:00 活动地点: 良东231 活动类型: 美育 周常活动 覆盖人群: 全体社员 本次 手工社石膏娃娃涂色活动 圆满落幕！活动中，社员们尽情发挥创意，调配缤纷色彩、细致勾勒纹路。大家沉浸在治愈的",
-      "credit": null,
-      "credit_type": "志愿服务",
-      "deadline": null,
-      "status": "unknown",
-      "source_level": "C",
-      "source_type": "rss",
-      "evidence": "",
-      "link_ok": true,
-      "checked_at": "2026-12-31",
-      "verified_at": "2026-12-31",
-      "id": "dc6f8ecb5e03"
     },
     {
       "title": "【岐黄·权益】岐黄志愿者编号查询端口",
